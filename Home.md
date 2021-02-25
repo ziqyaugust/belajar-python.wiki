@@ -1,0 +1,1 @@
+catatan belajar mengola data CSV. 
